@@ -1,0 +1,271 @@
+.courier-prime-regular {
+  font-family: "Courier Prime", monospace;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.courier-prime-bold {
+  font-family: "Courier Prime", monospace;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.courier-prime-regular-italic {
+  font-family: "Courier Prime", monospace;
+  font-weight: 400;
+  font-style: italic;
+}
+
+.courier-prime-bold-italic {
+  font-family: "Courier Prime", monospace;
+  font-weight: 700;
+  font-style: italic;
+}
+
+body{
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+
+    background-image: url(okumono_hoshi256.png);
+    background-position: center;
+    background-size: cover;
+
+    font-family: 'Courier Prime', sans-serif;
+
+    --primary-color: #9a9a9a;
+    --primary-background: rgb(26, 27, 27);
+    --darkpink: #fbc3c2;
+    --darkpink2: #d87877;
+    --mediumpink:#fbe6e1;
+    --bordercolor: #8a6362;
+    --lightpink: #fef6f4;
+}
+* {
+    box-sizing: border-box;
+}
+
+.header{
+    margin-left: 20px;
+    color: #d87877;
+}
+
+.hashtag{
+    font-size: 10px;
+    margin-left: 20px;
+    color: #d87877;
+}
+.background_space{
+    background-color: aqua;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+.todolist_holder{
+    max-width: 500px;
+    width: 90%;
+}
+
+.topmenu{
+    width: 100%;
+    height: 30px;
+    background-color: #fbc3c2;
+    border: 2px var(--bordercolor) solid; 
+    border-radius: 10px 10px 0px 0px;
+    display: flex;
+    justify-content: space-between;
+    
+}
+
+.tiny_buttons_container{
+    display: flex;
+    margin-top: 3px;
+    margin-right: 5px
+}
+
+.tiny_buttons{
+    width: 20px;
+    height: 20px;
+    background-color: var(--lightpink);
+    border-radius: 5px;
+    margin-right: 5px;
+    border: var(--bordercolor) 2px solid;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.todo_header{
+    width: 100%;
+    height: 60px;
+    background-color: var(--mediumpink);
+    display: flex;
+    align-items: center;
+    text-align: center;
+    border: 2px var(--bordercolor) solid; 
+    border-top: 0;
+}
+
+.todo_container{
+    background-color: var(--lightpink);
+    border: 2px var(--bordercolor) solid; 
+    border-radius: 0px 0px 10px 10px;
+    border-top: 0;
+    padding: 10px;
+}
+
+#header {
+    font-size: 3rem;
+}
+
+form {
+    width: 100%;
+    display: flex;
+}
+
+form input {
+    padding: 10px;
+    font-size: 15px;
+    font-family: 'Courier Prime';
+    border: none;
+    border-radius: 5px 0px 0px 5px;
+    border: var(--darkpink) 2px solid;
+    background-color: white;
+    width: 100%;
+}
+
+form input:hover {
+    cursor: text;
+    background-color: var(--mediumpink);
+    border: var(--darkpink) solid 2px;
+    text-color: var(--darkpink);
+}
+
+form input:focus{
+    outline: none;
+    border: solid 2px var(--darkpink);
+}
+
+form input::placeholder{
+    color: var(--bordercolor);
+}
+form button {
+    padding: 10px;
+    font-family: "Courier Prime";
+    font-size: 15px;
+    min-width: 100px;
+}
+
+
+button {
+    border: none;
+}
+
+button:hover {
+    cursor: pointer;
+}
+
+.todo-list {
+    /* Removes the bullet points */
+    list-style: none;
+    margin-left: -40px;
+}
+
+.todo-div {
+    margin: 1rem;
+    display: flex;
+    padding: 0.25em 0.5em;
+    border-radius: 5px;
+    color: var(--darkpink2);
+    background-color: white;
+    border: var(--darkpink) 2px solid;
+    align-items: center;
+    transition: all 0.3 ease;
+    overflow: hidden;
+}
+
+.todo-div li{
+    padding: 5px;
+    font-size: 15px;
+    flex: 1;
+}
+
+.check-btn, .delete-btn {
+    font-size: 15px;
+    cursor: pointer;
+    width: 2em;
+    height: 2em;
+    border-radius: 50%;
+    margin: 0 5px;
+    background-color: var(--mediumpink);
+}
+
+.fa-trash, .fa-check { 
+    pointer-events: none;
+    color: var(--darkpink2);
+}
+
+.fa-xmark{
+    color: var(--bordercolor);
+}
+.fa-window-minimize{
+    color: var(--bordercolor);
+    font-size: 11px;
+    margin-top: -5px;
+}
+ .fa-window-maximize{
+    color: var(--bordercolor);
+    font-size: 14px;
+ }
+ @keyframes flyOut {
+    0% {
+        transform: translateX(0);
+        opacity: 1;
+    }
+    100% {
+        transform: translateX(150%);
+        opacity: 0;
+    }
+}
+@keyframes shrink {
+    0% {
+        transform: scale(1);
+    }
+    100% {
+        transform: scale(0.9);
+    }
+}
+@keyframes collapse {
+    0% {
+        max-height: 100px; /* enough to fit your item */
+        margin: 1rem;
+        padding: 0.25em 0.5em;
+    }
+    100% {
+        max-height: 0;
+        margin: 0;
+        padding: 0;
+    }
+}
+.completed {
+    text-decoration: line-through;
+    opacity: 0.5;
+    animation: shrink 0.3s ease forwards;
+}
+
+.remove {
+    opacity: 0;
+    animation: flyOut 0.4s ease forwards, collapse 0.4s ease forwards;
+}
+
+.todo-btn{
+    background-color: var(--darkpink);
+    border-radius: 0px 5px 5px 0px;
+    color: var(--bordercolor);
+    font-weight: 550;
+    letter-spacing: 0.7px;
+}
